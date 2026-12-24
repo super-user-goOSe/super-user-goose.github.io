@@ -1,0 +1,5 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://super-user-goose.github.io/cpower-calc/sitemap.xml
+Sitemap: https://super-user-goose.github.io/cpower-calc-lite/sitemap.xml
