@@ -16,8 +16,6 @@ https://github.com/super-user-goOSe/cpower-calc-lite
 
 https://github.com/super-user-goOSe/mpower-calc
 
-https://github.com/super-user-goOSe/mpower-calc-lite
-
 https://github.com/super-user-goOSe/little-arcade
 
 https://github.com/super-user-goOSe/windows-memory-control
@@ -31,8 +29,6 @@ https://github.io/super-user-goOSe/cpower-calc
 https://github.io/super-user-goOSe/cpower-calc-lite
 
 https://github.io/super-user-goOSe/mpower-calc
-
-https://github.io/super-user-goOSe/mpower-calc-lite
 
 https://github.io/super-user-goOSe/little-arcade
 
